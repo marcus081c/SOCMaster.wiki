@@ -1,0 +1,52 @@
+# Identify IPs, domains, hashes, operating system commands with one click without leaving your browser tab.
+
+SOCbuddy can allow security analysts, system administrators, or incident responders to quickly look up artifacts on their SIEM or any web application containing log files. This tool may reduce triage and investigation times as well as headaches from manually searching IP addresses or operating system commands that require multiple tabs to keep track of.
+
+## HOW TO USE
+
+1. Highlight an artifact and Rightclick
+2. Select "SOCbuddy"
+3. Click one of the options available
+4. Menu will appear on lower right side containing information about the artifacts
+
+==============================
+## CONFIGURATION
+
+To query IP, Domain, and Hash using vendor API keys, the API key is required. Follow the steps:
+
+1. Click Extensions icon in Google Chrome's upper right menu
+2. Click "SOCbuddy" > Settings
+3. On the settings page, on the upper right corner click "Add API key"
+4. On intel source selection, select API key vendor
+5. Paste Vendor API key on the field
+6. Click save
+7. API key now added, IP/Domain/Hash scan using vendor API keys can now be used
+
+==============================
+
+## Example use case:
+
+1. Suspicious PowerShell logs show:
+Set-MpPreference -ExclusionPath "C:\users\public\documents\sucmra"
+
+A user can highlight and select the "Find command information" option and will be able to view the syntax and parameters of the command.
+
+2. Suspicious IP address from the firewall logs:
+x.x.x.x
+A user can highlight and select the "IP scan using vendor API keys" option and will be able to view IP reputation and data from vendors.
+
+3. Suspicous linux command show:
+wget http://malicious_url -O
+A user can highlight and select the "Find command information" option and will be able to view the syntax and parameters of the command.
+
+# Credits
+
+This chrome extension uses following websites as reference data:
+
+https://lolbas-project.github.io/
+https://gtfobins.github.io/
+https://ss64.com/
+https://man7.org/
+https://linux.die.net/
+https://learn.microsoft.com/en-us/powershell/module/
+https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands
