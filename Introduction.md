@@ -2,14 +2,14 @@
 
 SOCbuddy can allow security analysts, system administrators, or incident responders to quickly look up artifacts on their SIEM or any web application containing log files. This tool may reduce triage and investigation times as well as headaches from manually searching IP addresses or operating system commands that require multiple tabs to keep track of.
 
-## HOW TO USE
+## How to use
 
 1. Highlight an artifact and Rightclick
 2. Select "SOCbuddy"
 3. Click one of the options available
 4. Menu will appear on lower right side containing information about the artifacts
 
-## CONFIGURATION
+## Configuration
 
 To query IP, Domain, and Hash using vendor API keys, the API key is required. Follow the steps:
 
