@@ -37,7 +37,7 @@ A user can highlight and select the "Find command information" option and will b
 
 * A system administrator forgot the parameters for the creating a new AD user using New-ADUser cmdlet  
 
-He can highlight and select the "Find command information" option and will be able to view the syntax and parameters of the command.  
+The administrator can highlight and select the "Find command information" option and will be able to view the syntax and parameters of the command.  
 
 # Credits
 
