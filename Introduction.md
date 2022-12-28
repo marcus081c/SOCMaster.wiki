@@ -23,8 +23,7 @@ To query IP, Domain, and Hash using vendor API keys, the API key is required. Fo
 
 ## Example use case:
 
-* Suspicious PowerShell logs show:  
-Set-MpPreference -ExclusionPath "C:\users\public\documents\sucmra"  
+* Suspicious PowerShell logs show: Set-MpPreference -ExclusionPath "C:\users\public\documents\sucmra"  
 
 A user can highlight and select the "Find command information" option and will be able to view the syntax and parameters of the command.  
 
