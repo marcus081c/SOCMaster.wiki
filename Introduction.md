@@ -9,7 +9,6 @@ SOCbuddy can allow security analysts, system administrators, or incident respond
 3. Click one of the options available
 4. Menu will appear on lower right side containing information about the artifacts
 
-==============================
 ## CONFIGURATION
 
 To query IP, Domain, and Hash using vendor API keys, the API key is required. Follow the steps:
@@ -21,8 +20,6 @@ To query IP, Domain, and Hash using vendor API keys, the API key is required. Fo
 5. Paste Vendor API key on the field
 6. Click save
 7. API key now added, IP/Domain/Hash scan using vendor API keys can now be used
-
-==============================
 
 ## Example use case:
 
@@ -39,6 +36,9 @@ A user can highlight and select the "IP scan using vendor API keys" option and w
 * Suspicous linux command show:
 wget http://malicious_url -O
 A user can highlight and select the "Find command information" option and will be able to view the syntax and parameters of the command.
+
+* A system administrator forgot the parameters for the creating a new AD user using New-ADUser cmdlet
+He can highlight and select the "Find command information" option and will be able to view the syntax and parameters of the command.
 
 # Credits
 
