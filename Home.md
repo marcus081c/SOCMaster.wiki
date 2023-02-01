@@ -1,1 +1,1 @@
-Welcome to the SOCbuddy wiki!
+Welcome to the SOCMaster wiki!
